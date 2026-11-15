@@ -1,0 +1,50 @@
+[
+  {
+    "id": "parque-belem",
+    "nome": "Parque Belém",
+    "endereco": "Rua Chile, 150",
+    "bairro": "Parque Belém",
+    "cidade": "Francisco Morato",
+    "uf": "SP",
+    "cep": "07942-140",
+    "telefone": "+55 11 4608-9757",
+    "whatsapp": "551146089757",
+    "horario": "Seg–sex 8h–18h · Sáb 8h–17h · Dom 8h–12h",
+    "status": "confirmado",
+    "principal": true,
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Rua%20Chile%2C%20150%20-%20Parque%20Bel%C3%A9m%2C%20Francisco%20Morato%20-%20SP%2C%2007942-140",
+    "observacao": "Unidade principal e ponto de referência da rede."
+  },
+  {
+    "id": "belem-capela",
+    "nome": "Belém Capela",
+    "endereco": "Rua Antônio Soriano Dias, 81",
+    "bairro": "Belém Capela",
+    "cidade": "Francisco Morato",
+    "uf": "SP",
+    "cep": "07990-030",
+    "telefone": "+55 11 4608-9757",
+    "whatsapp": "551146089757",
+    "horario": "Horário a confirmar",
+    "status": "confirmar",
+    "principal": false,
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Rua%20Ant%C3%B4nio%20Soriano%20Dias%2C%2081%20-%20Bel%C3%A9m%20Capela%2C%20Francisco%20Morato%20-%20SP%2C%2007990-030",
+    "observacao": "Confirmar horário e atendimento ao público."
+  },
+  {
+    "id": "jardim-silvia",
+    "nome": "Jardim Silvia",
+    "endereco": "Rua Arcílio Federzoni, 341",
+    "bairro": "Jardim Silvia",
+    "cidade": "Francisco Morato",
+    "uf": "SP",
+    "cep": "07951-000",
+    "telefone": "+55 11 4488-7633",
+    "whatsapp": "551144887633",
+    "horario": "Horário a confirmar",
+    "status": "confirmar",
+    "principal": false,
+    "mapaUrl": "https://www.google.com/maps/search/?api=1&query=Rua%20Arc%C3%ADlio%20Federzoni%2C%20341%20-%20Jardim%20Silvia%2C%20Francisco%20Morato%20-%20SP%2C%2007951-000",
+    "observacao": "Endereço de registro do CNPJ; confirmar se é loja de atendimento ou sede/estoque."
+  }
+]

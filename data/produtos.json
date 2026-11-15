@@ -1,0 +1,344 @@
+[
+  {
+    "id": "cimento-cp2-50kg",
+    "nome": "Cimento CP II 50 kg",
+    "categoria": "basicos",
+    "unidade": "saco",
+    "preco": 34.9,
+    "descricao": "Cimento CP II para concreto, argamassa e reparos em obras e reformas. Saco de 50 kg.",
+    "destaque": true
+  },
+  {
+    "id": "areia-media-m3",
+    "nome": "Areia média",
+    "categoria": "basicos",
+    "unidade": "m³",
+    "preco": 129.0,
+    "descricao": "Areia média lavada para concreto, argamassa e assentamento. Vendida por m³.",
+    "destaque": true
+  },
+  {
+    "id": "pedra-brita-m3",
+    "nome": "Pedra britada nº 1",
+    "categoria": "basicos",
+    "unidade": "m³",
+    "preco": null,
+    "descricao": "Brita nº 1 para concreto e base de piso. Preço e disponibilidade sob consulta.",
+    "destaque": false
+  },
+  {
+    "id": "tijolo-baiano-9-furos",
+    "nome": "Tijolo baiano 9 furos",
+    "categoria": "basicos",
+    "unidade": "un",
+    "preco": 0.89,
+    "descricao": "Tijolo cerâmico de 9 furos para alvenaria de vedação. Rendimento depende do projeto.",
+    "destaque": true
+  },
+  {
+    "id": "bloco-concreto-14x19x39",
+    "nome": "Bloco de concreto 14x19x39 cm",
+    "categoria": "basicos",
+    "unidade": "un",
+    "preco": 2.4,
+    "descricao": "Bloco estrutural de concreto para alvenaria e muros.",
+    "destaque": false
+  },
+  {
+    "id": "argamassa-ac-iii-20kg",
+    "nome": "Argamassa AC III 20 kg",
+    "categoria": "basicos",
+    "unidade": "saco",
+    "preco": 18.9,
+    "descricao": "Argamassa colante para assentamento de porcelanato e cerâmica.",
+    "destaque": false
+  },
+  {
+    "id": "cal-hidratada-20kg",
+    "nome": "Cal hidratada 20 kg",
+    "categoria": "basicos",
+    "unidade": "saco",
+    "preco": 12.5,
+    "descricao": "Cal para argamassas, pintura e preparação de superfícies.",
+    "destaque": false
+  },
+  {
+    "id": "graute-25kg",
+    "nome": "Graute 25 kg",
+    "categoria": "basicos",
+    "unidade": "saco",
+    "preco": 24.9,
+    "descricao": "Graute para preenchimento de blocos e reforço estrutural.",
+    "destaque": false
+  },
+  {
+    "id": "fio-flexivel-2-5mm-100m",
+    "nome": "Fio flexível 2,5 mm — 100 m",
+    "categoria": "eletrica",
+    "unidade": "rolo",
+    "preco": 189.0,
+    "descricao": "Fio de cobre flexível para instalações elétricas residenciais.",
+    "destaque": false
+  },
+  {
+    "id": "cabo-flexivel-4mm-100m",
+    "nome": "Cabo flexível 4 mm — 100 m",
+    "categoria": "eletrica",
+    "unidade": "rolo",
+    "preco": 299.0,
+    "descricao": "Cabo de cobre para circuitos de maior potência.",
+    "destaque": false
+  },
+  {
+    "id": "disjuntor-monopolar-20a",
+    "nome": "Disjuntor monopolar 20 A",
+    "categoria": "eletrica",
+    "unidade": "un",
+    "preco": 24.9,
+    "descricao": "Disjuntor para proteção de circuitos residenciais.",
+    "destaque": false
+  },
+  {
+    "id": "tomada-2p-t",
+    "nome": "Tomada 2P+T 10 A",
+    "categoria": "eletrica",
+    "unidade": "un",
+    "preco": 12.9,
+    "descricao": "Tomada padrão brasileiro com pino terra.",
+    "destaque": false
+  },
+  {
+    "id": "interruptor-simples",
+    "nome": "Interruptor simples",
+    "categoria": "eletrica",
+    "unidade": "un",
+    "preco": 9.9,
+    "descricao": "Interruptor de embutir para iluminação.",
+    "destaque": false
+  },
+  {
+    "id": "lampada-led-9w",
+    "nome": "Lâmpada LED 9 W",
+    "categoria": "eletrica",
+    "unidade": "un",
+    "preco": 12.9,
+    "descricao": "Lâmpada LED de 9 W, luz branca, para uso residencial.",
+    "destaque": false
+  },
+  {
+    "id": "tubo-pvc-25mm-6m",
+    "nome": "Tubo PVC 25 mm — 6 m",
+    "categoria": "hidraulica",
+    "unidade": "barra",
+    "preco": 34.9,
+    "descricao": "Tubo de PVC para instalações hidráulicas de água fria.",
+    "destaque": false
+  },
+  {
+    "id": "joelho-pvc-25mm",
+    "nome": "Joelho PVC 25 mm 90°",
+    "categoria": "hidraulica",
+    "unidade": "un",
+    "preco": 3.5,
+    "descricao": "Conexão de PVC para mudança de direção da tubulação.",
+    "destaque": false
+  },
+  {
+    "id": "registro-gaveta-3-4",
+    "nome": "Registro de gaveta 3/4",
+    "categoria": "hidraulica",
+    "unidade": "un",
+    "preco": 39.9,
+    "descricao": "Registro para controle de água em instalações prediais.",
+    "destaque": false
+  },
+  {
+    "id": "caixa-dagua-1000l",
+    "nome": "Caixa d'água 1.000 L",
+    "categoria": "hidraulica",
+    "unidade": "un",
+    "preco": null,
+    "descricao": "Caixa d'água de polietileno com 1.000 L. Modelos e disponibilidade sob consulta.",
+    "destaque": true
+  },
+  {
+    "id": "vaso-sanitario",
+    "nome": "Vaso sanitário com caixa acoplada",
+    "categoria": "hidraulica",
+    "unidade": "un",
+    "preco": null,
+    "descricao": "Conjunto de vaso sanitário. Modelos e preços sob consulta.",
+    "destaque": false
+  },
+  {
+    "id": "torneira-jardim",
+    "nome": "Torneira de jardim 1/2",
+    "categoria": "hidraulica",
+    "unidade": "un",
+    "preco": 29.9,
+    "descricao": "Torneira de metal para área externa e jardim.",
+    "destaque": false
+  },
+  {
+    "id": "tinta-acrilica-18l",
+    "nome": "Tinta acrílica premium 18 L",
+    "categoria": "tintas",
+    "unidade": "lata",
+    "preco": 289.0,
+    "descricao": "Tinta acrílica premium para fachadas e ambientes internos. Lata de 18 L.",
+    "destaque": true
+  },
+  {
+    "id": "latex-18l",
+    "nome": "Tinta látex 18 L",
+    "categoria": "tintas",
+    "unidade": "lata",
+    "preco": 179.0,
+    "descricao": "Tinta látex econômica para paredes internas.",
+    "destaque": false
+  },
+  {
+    "id": "esmalte-sintetico-3-6l",
+    "nome": "Esmalte sintético 3,6 L",
+    "categoria": "tintas",
+    "unidade": "lata",
+    "preco": 89.9,
+    "descricao": "Esmalte para madeira e metal, acabamento brilhante.",
+    "destaque": false
+  },
+  {
+    "id": "massa-corrida-25kg",
+    "nome": "Massa corrida 25 kg",
+    "categoria": "tintas",
+    "unidade": "balde",
+    "preco": 74.9,
+    "descricao": "Massa para nivelamento e preparação de paredes.",
+    "destaque": false
+  },
+  {
+    "id": "rolo-la-23cm",
+    "nome": "Rolo de lã 23 cm",
+    "categoria": "tintas",
+    "unidade": "un",
+    "preco": 29.9,
+    "descricao": "Rolo para pintura de paredes e tetos.",
+    "destaque": false
+  },
+  {
+    "id": "pincel-2",
+    "nome": "Pincel 2 polegadas",
+    "categoria": "tintas",
+    "unidade": "un",
+    "preco": 12.9,
+    "descricao": "Pincel para recortes, cantos e pequenas áreas.",
+    "destaque": false
+  },
+  {
+    "id": "prego-18x27-1kg",
+    "nome": "Prego 18x27 — 1 kg",
+    "categoria": "ferragens",
+    "unidade": "kg",
+    "preco": 19.9,
+    "descricao": "Prego de aço para madeira e estruturas leves.",
+    "destaque": false
+  },
+  {
+    "id": "parafuso-madeira-4x40-100un",
+    "nome": "Parafuso para madeira 4x40 — 100 un",
+    "categoria": "ferragens",
+    "unidade": "caixa",
+    "preco": 24.9,
+    "descricao": "Parafuso para fixação em madeira, cabeça Philips.",
+    "destaque": false
+  },
+  {
+    "id": "dobradica-3",
+    "nome": "Dobradiça 3 polegadas",
+    "categoria": "ferragens",
+    "unidade": "par",
+    "preco": 9.9,
+    "descricao": "Dobradiça de metal para portas e portões.",
+    "destaque": false
+  },
+  {
+    "id": "fechadura-externa",
+    "nome": "Fechadura externa",
+    "categoria": "ferragens",
+    "unidade": "un",
+    "preco": 89.9,
+    "descricao": "Fechadura para portas externas com chave.",
+    "destaque": false
+  },
+  {
+    "id": "cadeado-40mm",
+    "nome": "Cadeado 40 mm",
+    "categoria": "ferragens",
+    "unidade": "un",
+    "preco": 39.9,
+    "descricao": "Cadeado de latão para portões, portas e armários.",
+    "destaque": false
+  },
+  {
+    "id": "madeirite-18mm",
+    "nome": "Madeirite 18 mm",
+    "categoria": "madeira",
+    "unidade": "chapa",
+    "preco": null,
+    "descricao": "Chapa de madeira compensada para formas e tapumes. Preço sob consulta.",
+    "destaque": false
+  },
+  {
+    "id": "caibro-6x6-3m",
+    "nome": "Caibro 6x6 cm — 3 m",
+    "categoria": "madeira",
+    "unidade": "barra",
+    "preco": 44.9,
+    "descricao": "Caibro de madeira para telhado e estruturas leves.",
+    "destaque": false
+  },
+  {
+    "id": "ripa-2x5-3m",
+    "nome": "Ripa 2x5 cm — 3 m",
+    "categoria": "madeira",
+    "unidade": "barra",
+    "preco": 19.9,
+    "descricao": "Ripa de madeira para telhado e forros.",
+    "destaque": false
+  },
+  {
+    "id": "porta-madeira-80cm",
+    "nome": "Porta de madeira 80 cm",
+    "categoria": "madeira",
+    "unidade": "un",
+    "preco": null,
+    "descricao": "Porta de madeira para uso interno. Modelos e preços sob consulta.",
+    "destaque": false
+  },
+  {
+    "id": "telha-fibrocimento-2-44m",
+    "nome": "Telha de fibrocimento 2,44 m",
+    "categoria": "telhas",
+    "unidade": "un",
+    "preco": 54.9,
+    "descricao": "Telha de fibrocimento de 2,44 m para cobertura de galpões e residências.",
+    "destaque": true
+  },
+  {
+    "id": "cumeeira-fibrocimento",
+    "nome": "Cumeeira de fibrocimento",
+    "categoria": "telhas",
+    "unidade": "un",
+    "preco": 39.9,
+    "descricao": "Cumeeira para arremate de telhados de fibrocimento.",
+    "destaque": false
+  },
+  {
+    "id": "telha-ceramica",
+    "nome": "Telha cerâmica",
+    "categoria": "telhas",
+    "unidade": "un",
+    "preco": 2.9,
+    "descricao": "Telha cerâmica para cobertura residencial.",
+    "destaque": false
+  }
+]
