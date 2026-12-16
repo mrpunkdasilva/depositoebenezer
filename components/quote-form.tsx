@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState, type FormEvent } from "react";
+import { useEffect, useMemo, useState, type FormEvent } from "react";
 import { LoaderCircle } from "lucide-react";
 import { useStore } from "@/context/store-context";
 import { produtos, produtosPorId } from "@/lib/data";
@@ -21,6 +21,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Textarea } from "@/components/ui/textarea";
+import { registerQuoteAction } from "@/app/(public)/enviar/actions";
 import { QuoteFormSkeleton } from "./skeletons";
 import { IconArrowRight, IconCheck, IconWhatsApp } from "./icons";
 
@@ -35,7 +36,10 @@ const pagamentos = [
 ].map((pagamento) => ({ value: pagamento, label: pagamento }));
 
 export function QuoteForm() {
-  const { items, unidade, hydrated } = useStore();
+  const { items, unidade, hydrated, totais } = useStore();
+  const [loggedIn, setLoggedIn] = useState(false);
+  const [salvarNaConta, setSalvarNaConta] = useState(true);
+  const [registroStatus, setRegistroStatus] = useState<"idle" | "saving" | "saved" | "error">("idle");
   const [cliente, setCliente] = useState<DadosCliente>({
     nome: "",
     telefone: "",
@@ -48,6 +52,21 @@ export function QuoteForm() {
   const [erros, setErros] = useState<Record<string, string>>({});
   const [linkWhatsApp, setLinkWhatsApp] = useState<string | null>(null);
   const [enviando, setEnviando] = useState(false);
+
+  useEffect(() => {
+    let ativo = true;
+    fetch("/api/session", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((data) => {
+        if (ativo) setLoggedIn(Boolean(data?.user));
+      })
+      .catch(() => {
+        if (ativo) setLoggedIn(false);
+      });
+    return () => {
+      ativo = false;
+    };
+  }, []);
 
   const mensagem = useMemo(
     () =>
@@ -95,7 +114,7 @@ export function QuoteForm() {
     return Object.keys(novosErros).length === 0;
   }
 
-  function enviar(event: FormEvent<HTMLFormElement>) {
+  async function enviar(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!validar()) return;
 
@@ -110,6 +129,25 @@ export function QuoteForm() {
     setEnviando(true);
     window.open(url, "_blank", "noopener,noreferrer");
     window.setTimeout(() => setEnviando(false), 1200);
+
+    if (loggedIn && salvarNaConta) {
+      setRegistroStatus("saving");
+      try {
+        const res = await registerQuoteAction({
+          unidadeId: unidade.id,
+          unidadeNome: unidade.nome,
+          items,
+          cliente,
+          totais,
+          mensagem: mensagemAtual,
+        });
+        setRegistroStatus(res.ok ? "saved" : "error");
+      } catch {
+        setRegistroStatus("error");
+      }
+    } else {
+      setRegistroStatus("idle");
+    }
   }
 
   if (!hydrated) {
@@ -333,8 +371,34 @@ export function QuoteForm() {
             >
               Abrir conversa da loja
             </a>
+            {loggedIn && salvarNaConta ? (
+              <p className="mt-2 font-semibold">
+                {registroStatus === "saving" && "Salvando na sua conta..."}
+                {registroStatus === "saved" && "Orçamento salvo na sua conta."}
+                {registroStatus === "error" && "Não foi possível salvar na conta, mas o WhatsApp foi aberto."}
+              </p>
+            ) : null}
           </div>
         ) : null}
+
+        <div className="mt-4 rounded-xl border border-sand-200 bg-sand-50 p-3 text-xs leading-relaxed text-stone-600">
+          {loggedIn ? (
+            <label className="flex cursor-pointer items-start gap-2">
+              <input
+                type="checkbox"
+                checked={salvarNaConta}
+                onChange={(e) => setSalvarNaConta(e.target.checked)}
+                className="mt-0.5"
+              />
+              <span>Salvar este orçamento na minha conta para consultar depois (não impede o envio pelo WhatsApp).</span>
+            </label>
+          ) : (
+            <p>
+              <Link href="/login?next=/enviar" className="font-bold text-brand-700 underline underline-offset-2">Entre na sua conta</Link>{" "}
+              se quiser salvar seus orçamentos. Você pode enviar pelo WhatsApp normalmente sem login.
+            </p>
+          )}
+        </div>
 
         <p className="mt-3 text-center text-[10px] leading-relaxed text-stone-400">
           O WhatsApp abrirá com a lista pronta. O orçamento é confirmado após o

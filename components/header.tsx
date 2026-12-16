@@ -7,13 +7,18 @@ import {
   ClipboardList,
   House,
   Info,
+  LogIn,
   MapPin,
   Menu as MenuIcon,
   PackageSearch,
+  Shield,
+  User,
+  Wrench,
   type LucideIcon,
 } from "lucide-react";
 import { navegacao, site } from "@/lib/site";
 import { useStore } from "@/context/store-context";
+import type { SessionUser } from "@/lib/auth/types";
 import { UnitSelector } from "./unit-selector";
 import { IconWhatsApp } from "./icons";
 
@@ -26,8 +31,27 @@ const ICONES_MENU: Record<string, LucideIcon> = {
   "/orcamento": ClipboardList,
 };
 
-export function Header() {
+function accountLinks(user: SessionUser | null | undefined) {
+  if (!user) return [{ href: "/login", label: "Entrar", icon: LogIn }];
+  const links: { href: string; label: string; icon: LucideIcon }[] = [];
+  if (user.roles.includes("client")) {
+    links.push({ href: "/conta", label: "Minha conta", icon: User });
+  }
+  if (user.roles.includes("admin") || user.roles.includes("it")) {
+    links.push({ href: "/admin", label: "Admin", icon: Shield });
+  }
+  if (user.roles.includes("it")) {
+    links.push({ href: "/it", label: "TI", icon: Wrench });
+  }
+  if (links.length === 0) {
+    links.push({ href: "/login", label: "Entrar", icon: LogIn });
+  }
+  return links;
+}
+
+export function Header({ user }: { user?: SessionUser | null }) {
   const { itemCount, hydrated } = useStore();
+  const contaLinks = accountLinks(user);
 
   return (
     <header className="sticky top-0 z-40 border-b border-sand-200 bg-sand-50/95 backdrop-blur">
@@ -82,6 +106,16 @@ export function Header() {
               className="rounded-full px-3 py-2 text-sm font-semibold text-stone-600 transition hover:bg-brand-50 hover:text-brand-800"
             >
               {item.label}
+            </Link>
+          ))}
+          {contaLinks.map((conta) => (
+            <Link
+              key={conta.href}
+              href={conta.href}
+              className="inline-flex items-center gap-1.5 rounded-full px-3 py-2 text-sm font-semibold text-stone-600 transition hover:bg-brand-50 hover:text-brand-800"
+            >
+              <conta.icon className="h-4 w-4" />
+              {conta.label}
             </Link>
           ))}
         </nav>
@@ -142,6 +176,16 @@ export function Header() {
               <ClipboardList className="h-4 w-4 shrink-0 text-brand-700" />
               Meu orçamento
             </Link>
+            {contaLinks.map((conta) => (
+              <Link
+                key={conta.href}
+                href={conta.href}
+                className="flex items-center gap-2.5 rounded-lg px-3 py-2 text-sm font-semibold text-stone-700 hover:bg-brand-50 hover:text-brand-800"
+              >
+                <conta.icon className="h-4 w-4 shrink-0 text-brand-700" />
+                {conta.label}
+              </Link>
+            ))}
           </div>
         </details>
       </div>

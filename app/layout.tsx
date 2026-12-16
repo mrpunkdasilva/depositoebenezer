@@ -1,8 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { StoreProvider } from "@/context/store-context";
-import { Header } from "@/components/header";
-import { Footer } from "@/components/footer";
 import { site } from "@/lib/site";
 import { getSiteUrl } from "@/lib/site-url";
 
@@ -32,13 +30,7 @@ export const metadata: Metadata = {
       { url: "/favicon-32x32.png", type: "image/png", sizes: "32x32" },
       { url: "/favicon-16x16.png", type: "image/png", sizes: "16x16" },
     ],
-    apple: [
-      {
-        url: "/apple-touch-icon.png",
-        type: "image/png",
-        sizes: "180x180",
-      },
-    ],
+    apple: [{ url: "/apple-touch-icon.png", type: "image/png", sizes: "180x180" }],
   },
   openGraph: {
     type: "website",
@@ -62,18 +54,8 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="pt-BR">
-      <body className="min-h-screen font-sans">
-        <StoreProvider>
-          <a
-            href="#conteudo"
-            className="sr-only rounded-lg bg-brand-800 px-4 py-2 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50"
-          >
-            Pular para o conteúdo
-          </a>
-          <Header />
-          <main id="conteudo">{children}</main>
-          <Footer />
-        </StoreProvider>
+      <body className="min-h-screen bg-sand-50 font-sans text-stone-800">
+        <StoreProvider>{children}</StoreProvider>
       </body>
     </html>
   );
